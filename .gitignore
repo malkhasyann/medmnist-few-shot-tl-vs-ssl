@@ -1,11 +1,13 @@
-# Paths in the project to ignore
-#   data
-data/
-*.npz
+# Paths in the project to ignore. Mainly
+# created for Google Drive.
+#   data: tracks only scripts for downloadings
+data/*.npz
+data/*.png
 runs/
-#   checkpoints
+#   checkpoints and debugging outputs
+checkpoints/
 *.pt
-
+outputs/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
