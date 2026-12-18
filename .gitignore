@@ -3,7 +3,6 @@
 #   data: tracks only scripts for downloadings
 data/*.npz
 data/*.png
-runs/
 #   checkpoints and debugging outputs
 checkpoints/
 *.pt
