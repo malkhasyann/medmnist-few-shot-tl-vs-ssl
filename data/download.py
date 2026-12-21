@@ -18,7 +18,8 @@ def download(flag: str, size: int, out_dir: str) -> str:
     """Downloads <flag>_<size>.npz into out_dir (skipped if it is already there and intact)."""
     dataset_class = getattr(medmnist, INFO[flag]["python_class"])   # e.g. "pathmnist" → PathMNIST
     dataset_class(split="train", download=True, size=size, root=out_dir)  # fetches the whole file
-    return os.path.join(out_dir, f"{flag}_{size}.npz")
+    suffix = "" if size == 28 else f"_{size}"   # medmnist names the 28-px file "<flag>.npz"
+    return os.path.join(out_dir, f"{flag}{suffix}.npz")
 
 
 def check(path: str, flag: str, size: int) -> None:
